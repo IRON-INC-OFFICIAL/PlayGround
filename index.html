@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <meta name="theme-color" content="#a6e9e8">
+  <title>Cloudling — The Sky Garden</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="game-shell">
+    <canvas id="world" aria-label="Cloudling dream lobby game"></canvas>
+    <div class="vignette"></div>
+    <header class="topbar glass">
+      <a class="brand" href="#" aria-label="Cloudling home"><span class="brand-mark">✦</span><span>CLOUDLING<small>THE SKY GARDEN</small></span></a>
+      <div class="room-status"><span class="live-dot"></span><span>SKY GARDEN</span><i></i><span>ROOM 01</span><b>3 / 12</b></div>
+      <div class="top-actions"><button id="mic-btn" class="mic-button" type="button"><span class="mic-icon">♩</span><span id="mic-label">MIC OFF</span></button><button id="sound-btn" class="icon-button" type="button" aria-label="Toggle sound">♫</button><button id="help-btn" class="icon-button" type="button" aria-label="Show controls">?</button></div>
+    </header>
+
+    <section class="mission glass" aria-label="Your mission">
+      <div class="section-kicker"><span class="sparkle">✧</span> TODAY'S LITTLE QUEST</div>
+      <div class="quest-title">Gather the <em>daydreams</em></div>
+      <div class="quest-copy">Find the floating glow-orbs<br>around the garden.</div>
+      <div class="quest-progress"><div class="progress-track"><span id="progress-fill"></span></div><strong><span id="orb-count">0</span><small> / 5</small></strong></div>
+      <div id="quest-status" class="quest-status">5 little lights are waiting ✨</div>
+    </section>
+
+    <aside class="visitors glass">
+      <div class="visitor-head"><span>IN THE GARDEN</span><span class="visitor-count">03</span></div>
+      <div class="visitor-row"><span class="avatar avatar-mint">✿</span><span><b>moss.exe</b><small>near the fountain</small></span><span class="voice-wave">▮▮▮</span></div>
+      <div class="visitor-row"><span class="avatar avatar-lilac">☁</span><span><b>luna bloom</b><small>wandering</small></span><span class="quiet-dot"></span></div>
+      <div class="visitor-row"><span class="avatar avatar-peach">☆</span><span><b>tiny comet</b><small>by the arches</small></span><span class="quiet-dot"></span></div>
+      <div class="social-note"><span>✦</span> Say hi, little wanderer!</div>
+    </aside>
+
+    <div class="location-pill glass"><span class="location-glyph">⌖</span><span id="location-label">CLOUD MEADOW</span><span class="location-divider"></span><span id="coords-label">N 00 · E 00</span></div>
+
+    <div class="toast" id="toast" aria-live="polite"></div>
+
+    <div class="controls-hint glass" id="controls-hint"><span class="hint-key">W A S D</span> wander <span class="hint-sep">·</span><span class="hint-key">HOLD CLICK</span> push off <span class="hint-sep">·</span><span class="hint-key">SPACE</span> hop</div>
+
+    <div class="touch-controls" aria-label="Touch movement controls">
+      <div class="dpad"><button data-move="forward" aria-label="Move forward">⌃</button><div><button data-move="left" aria-label="Move left">‹</button><button data-move="back" aria-label="Move back">⌄</button><button data-move="right" aria-label="Move right">›</button></div></div>
+      <div class="touch-actions"><button class="touch-hop" id="touch-hop">HOP</button><button class="touch-push" id="touch-push">PUSH</button></div>
+    </div>
+
+    <div class="mic-notice glass" id="mic-notice"><span>🎙</span><span id="mic-notice-text">Your mic is off. Turn it on to check your device.</span><button id="notice-close" aria-label="Close">×</button></div>
+
+    <div class="help-modal glass" id="help-modal" role="dialog" aria-modal="true" aria-label="How to play">
+      <button id="close-help" class="close-button" aria-label="Close help">×</button><div class="section-kicker">A SOFT PLACE TO WANDER</div><h2>How to <em>float</em></h2>
+      <p>You're a little bot with no legs — your arms are your way around. Reach out and push off the world to glide through the garden.</p>
+      <div class="help-row"><span>W A S D</span> Move around</div><div class="help-row"><span>Mouse / touch drag</span> Look around</div><div class="help-row"><span>Hold click / PUSH</span> Plant a hand & push off</div><div class="help-row"><span>Space / HOP</span> Bounce into the air</div>
+      <div class="help-foot">No rush. The clouds aren't going anywhere ☁</div>
+    </div>
+    <footer class="brand-footer">a tiny place among the clouds <span>✧</span></footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
